@@ -1,0 +1,83 @@
+{
+  "header": {
+    "logo": "logos.png",
+    "title1": "NEW SEASON",
+    "title2": "COMING SOON",
+    "navigation": [
+      {
+        "text": "BROADCASTING",
+        "href": "#intro"
+      },
+      {
+        "text": "OUT OF HOME",
+        "href": "#work"
+      },
+      {
+        "text": "STUDIOS",
+        "href": "#about"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "intro",
+      "title": "PRIMEDIA BROADCASTING",
+      "image": "broadcasting.png",
+      "contacts": [
+        {
+          "label": "GENERAL ENQUIRIES:",
+          "email": "info@primedia.co.za"
+        },
+        {
+          "label": "ADVERTISING:",
+          "email": "advertising@primedia.co.za"
+        },
+        {
+          "label": "WEBSITE:",
+          "url": "https://primediabroadcasting.co.za",
+          "text": "primediabroadcasting.co.za"
+        }
+      ],
+      "paragraphs": [
+        "The home of big brands, big personalities, and lucrative, responsive audiences, <em> Primedia Broadcasting</em> creates connections that achieve incredible results.",
+        "We are home to premium radio stations <em>947, 702, Kfm 94.5</em>&nbsp;and&nbsp;<em>CapeTalk</em>; as well as award-winning independent news brand&nbsp;<em>Eyewitness News</em>."
+      ]
+    },
+    {
+      "id": "work",
+      "title": "PRIMEDIA OUT OF HOME",
+      "image": "Primedia OOH Logo_Vertical_Navy (1).png",
+      "contacts": [
+        {
+          "label": "GENERAL ENQUIRIES:",
+          "email": "enquiries@primediaoutdoor.co.za"
+        },
+        {
+          "label": "WEBSITE:",
+          "url": "https://www.primediaoutdoor.co.za/",
+          "text": "primediaoutdoor.co.za"
+        }
+      ],
+      "paragraphs": [
+        "Primedia Outdoor is an independent premier provider of out of home media solutions in South Africa and 8 other key African markets. A consistent Level 1 BBBEE contributor, Primedia Outdoor is currently the largest wholly South-African owned out of home advertising media specialist that guarantees national outdoor exposure throughout South Africa and high reach into key markets in Africa."
+      ]
+    },
+    {
+      "id": "about",
+      "title": "PRIMEDIA STUDIOS",
+      "image": "studios.png",
+      "contacts": [
+        {
+          "label": "GENERAL ENQUIRIES:",
+          "email": "primediastudios@primedia.co.za"
+        }
+      ],
+      "paragraphs": [
+        "Here at Primedia Studios, we're not just content creators; we're storytellers with a purpose. Our commitment goes beyond the screens, aiming to uplift and showcase the richness of African narratives and talent. Join us on this exhilarating journey where innovation meets culture, and creativity knows no bounds. Together, let's shape the future of African media and leave an indelible mark on the global stage."
+      ]
+    }
+  ],
+  "footer": {
+    "copyright": "©2025 PRIMEDIA (PTY) LTD. ALL RIGHTS RESERVED."
+  }
+}

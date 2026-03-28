@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "default",
+  "rsc": false,
+  "tsx": true,
+  "resolvedPaths": {
+    "@/*": "./src/*"
+  },
+  "aliases": {
+    "@": "./src"
+  },
+  "registries": {
+    "@ss-blocks": "https://shadcn-blocks.com/registry.json"
+  }
+}
